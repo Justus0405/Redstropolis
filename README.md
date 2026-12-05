@@ -4,7 +4,7 @@
     <!-- Discord Badge -->
     <a href="https://discord.justus0405.com/"><img src="https://img.shields.io/discord/1370519315400495234?logo=Discord&logoColor=d13a3b&colorA=2c040c&colorB=d13a3b&style=for-the-badge"></a>
     <!-- Version Badge -->
-    <a href="https://github.com/Justus0405/Redstropolis/blob/main/Redstropolis.sh"><img src="https://img.shields.io/badge/Version-1.0_pre-blue?colorA=2c040c&colorB=d13a3b&style=for-the-badge"></a>
+    <a href="https://github.com/Justus0405/Redstropolis/blob/main/Redstropolis.sh"><img src="https://img.shields.io/badge/Version-1.1_pre-blue?colorA=2c040c&colorB=d13a3b&style=for-the-badge"></a>
     <!-- Stars Badge -->
 	<a href="https://github.com/Justus0405/Redstropolis/stargazers"><img src="https://img.shields.io/github/stars/Justus0405/Redstropolis?colorA=2c040c&colorB=d13a3b&style=for-the-badge"></a>
 	<!-- Contributors Badge -->
@@ -53,10 +53,11 @@ At its core, Redstropolis focuses on the Electrical Age mod by jrddunbr, providi
 | [BugTorch](https://github.com/GTNewHorizons/BugTorch)                         | GTNH Team       |
 | [CodeChickenCore](https://github.com/GTNewHorizons/CodeChickenCore)           | GTNH Team       |
 | [Controlling](https://github.com/GTNewHorizons/Controlling)                   | GTNH Team       |
-| [CropLoadCore](https://github.com/GTNewHorizons/CropLoadCore)                 | GTNH Team       |
+| [GTNHExtLib](https://github.com/GTNewHorizons/GTNHExtLib)                     | GTNH Team       |
 | [GTNHLib](https://github.com/GTNewHorizons/GTNHLib)                           | GTNH Team       |
 | [HelpFixer](https://github.com/GTNewHorizons/HelpFixer)                       | GTNH Team       |
 | [Hodgepodge](https://github.com/GTNewHorizons/Hodgepodge)                     | GTNH Team       |
+| [JarJar](https://github.com/GTNewHorizons/JarJar)                             | GTNH Team       |
 | [MouseTweaks](https://github.com/GTNewHorizons/MouseTweaks)                   | GTNH Team       |
 | [NetherPortalFix](https://github.com/GTNewHorizons/NetherPortalFix)           | GTNH Team       |
 | [NotEnoughItems](https://github.com/GTNewHorizons/NotEnoughItems)             | GTNH Team       |

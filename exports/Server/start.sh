@@ -10,4 +10,4 @@ if [ ! -f "eula.txt" ]; then
     echo "eula=true" >eula.txt
 fi
 
-java -Xms${MEMORY} -Xmx${MEMORY} -Dfml.readTimeout=180 -Dfml.queryResult=confirm @java9args.txt -jar lwjgl3ify-forgePatches.jar nogui
+java -Xms${MEMORY} -Xmx${MEMORY} -Dfml.readTimeout=180 -Duser.language=en -Dfml.queryResult=confirm @java9args.txt -jar lwjgl3ify-forgePatches.jar nogui

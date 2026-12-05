@@ -26,10 +26,11 @@ export githubRepos=(
     "GTNewHorizons/Bugtorch"
     "GTNewHorizons/CodeChickenCore"
     "GTNewHorizons/Controlling"
-    "GTNewHorizons/CropLoadCore"
+    "GTNewHorizons/GTNHExtLib"
     "GTNewHorizons/GTNHLib"
     "GTNewHorizons/HelpFixer"
     "GTNewHorizons/Hodgepodge"
+    "GTNewHorizons/JarJar"
     "GTNewHorizons/MouseTweaks"
     "GTNewHorizons/NetherPortalFix"
     "GTNewHorizons/NotEnoughItems"
@@ -64,8 +65,8 @@ export resourcepacks=(
 # 3. Update java9args.txt from https://github.com/GTNewHorizons/lwjgl3ify/blob/master/java9args.txt
 # 4. No OCD Replacing minecraft_server.1.7.10.jar
 export lwjgl3=(
-    "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.33/lwjgl3ify-3.0.33-multimc.zip"
-    "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.33/lwjgl3ify-3.0.33.jar"
+    "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.1.1/lwjgl3ify-3.1.1-multimc.zip"
+    "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.1.1/lwjgl3ify-3.1.1.jar"
 )
 
 ### PROGRAM START ###
